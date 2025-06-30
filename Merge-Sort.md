@@ -1,6 +1,4 @@
-# Merge Sort
-
-void merge(int arr[],int st,int mid,int end){
+`void merge(int arr[],int st,int mid,int end){
     int temp[end-st+1];//temporary array to store the merged result
     int i=st,j=mid+1,idx=0;
     
@@ -35,12 +33,14 @@ void merge(int arr[],int st,int mid,int end){
             
         }
 }
+`
+***
 
-void mergeSort(int arr[],int st,int end){
+`void mergeSort(int arr[],int st,int end){
     if(st<end){
     int mid=st+(end-st)/2;//find the middle point
     mergeSort(arr,st,mid);//sort the left half
     mergeSort(arr,mid+1,end);//sort the right half
     merge(arr,st,mid,end);//merge the sorted halves
         }
-}
+}`
